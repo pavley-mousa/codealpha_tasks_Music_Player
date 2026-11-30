@@ -7,6 +7,12 @@
 
 A browser-based music player with editable playlists, track management, customizable branding, and support for SoundCloud widgets and direct audio URLs.
 
+## Live Demo
+
+**[Open the live music player](https://codealphatasksmusicplayer.vercel.app/)**
+
+The production site is automatically updated from the `main` branch.
+
 ## Features
 
 - **Playlist management:** Create, rename, edit, and delete playlists.
@@ -37,8 +43,6 @@ The project is static and does not require a package installation.
 ```bash
 git clone https://github.com/pavley-mousa/codealpha_tasks_Music_Player.git
 cd codealpha_tasks_Music_Player
-
-# Serve the project locally
 python -m http.server 8000
 ```
 
